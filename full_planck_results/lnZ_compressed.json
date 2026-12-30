@@ -1,0 +1,20 @@
+{
+ "LambdaCDM_DES": -850.1944,
+ "w0waCDM_DES": -851.0285,
+ "cdedm_exp_DES": -846.6672,
+ "cdedm_exp_DES_twosided": -847.1418,
+ "cdedm_pl_DES": -847.0467,
+ "cdedm_pl_DES_twosided": -847.4332,
+ "LambdaCDM_Pantheon": -753.4,
+ "w0waCDM_Pantheon": -751.4704,
+ "cdedm_exp_Pantheon": -747.6472,
+ "cdedm_exp_Pantheon_twosided": -748.1005,
+ "cdedm_pl_Pantheon": -747.8484,
+ "cdedm_pl_Pantheon_twosided": -748.758,
+ "LambdaCDM_Union3": -46.6626,
+ "w0waCDM_Union3": -44.6576,
+ "cdedm_exp_Union3": -41.8922,
+ "cdedm_exp_Union3_twosided": -42.5549,
+ "cdedm_pl_Union3": -42.5691,
+ "cdedm_pl_Union3_twosided": -43.2343
+}

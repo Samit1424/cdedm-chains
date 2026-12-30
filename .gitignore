@@ -1,0 +1,9 @@
+__pycache__/
+.DS_Store
+# output of run_chain.py
+/results/
+/*_mnu*.npz
+# cloned for full_planck.py
+/planck-lite-py/
+# downloaded by data.py
+/dataset/
